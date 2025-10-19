@@ -1,0 +1,9 @@
+numpy
+scipy
+chromadb
+sentence-transformers
+pydantic-settings
+llama-index 
+llama-index-llms-openai
+llama-index-llms-openrouter
+python-dotenv
